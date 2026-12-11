@@ -8,8 +8,8 @@ description: The definitive self-hosted URL shortener
 author: Alejandro Celaya
 license: MIT
 homepage: https://shlink.io
-repository: https://github.com/shlinkio/shlink
-stars: 5230
+repository: https://github.com/getshlink/shlink
+stars: 5470
 tags: [url-shortener]
 alternativeTo: [bitly, tinyurl]
 readme: |
