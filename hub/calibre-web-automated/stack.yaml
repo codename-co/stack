@@ -10,8 +10,9 @@ updated_at: 2025-02-11
 description: Self-hosted digital library solution
 author: CrocodileStick
 license: GPL-3.0
+homepage: https://calibre-web-automated.org
 repository: https://github.com/crocodilestick/Calibre-Web-Automated
-stars: 6140
+stars: 7050
 tags: [ebook]
 alternativeTo: []
 readme: |
